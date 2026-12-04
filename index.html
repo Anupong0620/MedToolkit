@@ -1,9 +1,8 @@
 <!DOCTYPE html>
-<html lang="th" class="scroll-smooth">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Clinical Suite - Medical & Pharmacy Portal</title>
+<html lang="th" class="scroll-smooth dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinical Suite - Medical &amp; Pharmacy Portal</title>
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -29,8 +28,8 @@
 
   <!-- Google Fonts (Prompt & Sarabun) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&amp;family=Sarabun:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
 
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
@@ -109,7 +108,7 @@
       <div class="flex items-center gap-4">
         <!-- Logo Icon with glowing ring -->
         <div class="relative flex items-center justify-center p-3.5 bg-gradient-to-br from-emerald-500 to-teal-600 text-white rounded-2xl shadow-lg shadow-emerald-500/25 ring-4 ring-emerald-500/10 shrink-0">
-          <i data-lucide="layout-grid" class="w-8 h-8"></i>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="layout-grid" aria-hidden="true" class="lucide lucide-layout-grid w-8 h-8"><rect width="7" height="7" x="3" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="14" rx="1"></rect><rect width="7" height="7" x="3" y="14" rx="1"></rect></svg>
         </div>
         <div>
           <div class="flex flex-wrap items-center gap-2.5">
@@ -122,7 +121,7 @@
             </span>
           </div>
           <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1 font-medium">
-            Endo-Pharma Ecosystem • ศูนย์รวมโปรเจกต์และแอปพลิเคชันสนับสนุนงานคลินิก & เภสัชกรรม
+            Endo-Pharma Ecosystem • ศูนย์รวมโปรเจกต์และแอปพลิเคชันสนับสนุนงานคลินิก &amp; เภสัชกรรม
           </p>
         </div>
       </div>
@@ -132,24 +131,24 @@
         <!-- Live Counters -->
         <div class="hidden lg:flex items-center gap-2 px-3.5 py-2 bg-white/70 dark:bg-slate-800/70 backdrop-blur-md border border-slate-200/70 dark:border-slate-700/70 rounded-xl text-xs font-semibold text-slate-600 dark:text-slate-300 shadow-sm">
           <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-          <span>ระบบทั้งหมด: <strong id="statTotalCards" class="text-emerald-600 dark:text-emerald-400 font-bold">15</strong> ระบบ</span>
+          <span>ระบบทั้งหมด: <strong id="statTotalCards" class="text-emerald-600 dark:text-emerald-400 font-bold">14</strong> ระบบ</span>
         </div>
 
         <!-- Edit Mode Toggle -->
         <button id="editModeBtn" class="flex items-center gap-2 px-4 py-2.5 text-xs sm:text-sm font-semibold text-white bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 dark:from-emerald-600 dark:to-teal-700 rounded-xl shadow-md shadow-emerald-500/20 hover:shadow-lg hover:shadow-emerald-500/30 active:scale-95 transition-all">
-          <i id="editModeIcon" data-lucide="edit-3" class="w-4 h-4"></i>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="edit-3" aria-hidden="true" id="editModeIcon" class="lucide lucide-edit-3 w-4 h-4"><path d="M13 21h8"></path><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path></svg>
           <span id="editModeText">เปิดโหมดปรับแต่งบอร์ด</span>
         </button>
 
         <!-- Export Code Button -->
         <button id="exportCodeBtn" class="flex items-center gap-2 px-4 py-2.5 text-xs sm:text-sm font-semibold text-sky-700 bg-sky-50 border border-sky-200/80 rounded-xl hover:bg-sky-100/80 active:scale-95 transition-all dark:bg-sky-950/40 dark:border-sky-800/50 dark:text-sky-300 dark:hover:bg-sky-900/50 shadow-sm" title="Export โค้ดสำหรับอัปเดตขึ้น GitHub">
-          <i data-lucide="download" class="w-4 h-4"></i>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="download" aria-hidden="true" class="lucide lucide-download w-4 h-4"><path d="M12 15V3"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path></svg>
           <span>Export โค้ด</span>
         </button>
 
         <!-- Reset Button -->
         <button id="resetAllBtn" class="flex items-center gap-2 px-3.5 py-2.5 text-xs sm:text-sm font-medium text-slate-700 bg-white/80 dark:bg-slate-800/80 border border-slate-200/80 dark:border-slate-700 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-700/60 active:scale-95 transition-all shadow-sm" title="คืนค่าเริ่มต้นระบบทั้งหมด">
-          <i data-lucide="rotate-ccw" class="w-4 h-4 text-slate-500"></i>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="rotate-ccw" aria-hidden="true" class="lucide lucide-rotate-ccw w-4 h-4 text-slate-500"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg>
           <span class="hidden sm:inline">รีเซ็ต</span>
         </button>
 
@@ -163,7 +162,7 @@
 
         <!-- Light/Dark Theme Switcher -->
         <button id="themeToggleBtn" class="p-2.5 bg-white/80 dark:bg-slate-800/80 border border-slate-200/80 dark:border-slate-700 text-slate-700 dark:text-slate-300 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-700/60 active:scale-95 transition-all shadow-sm" title="สลับโหมดกลางวัน/กลางคืน">
-          <i id="themeIcon" data-lucide="moon" class="w-5 h-5"></i>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="sun" aria-hidden="true" id="themeIcon" class="lucide lucide-sun w-5 h-5"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>
         </button>
       </div>
     </header>
@@ -181,15 +180,15 @@
       </div>
       <div class="flex flex-wrap items-center gap-2.5">
         <button onclick="openFolderModal()" class="flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold text-teal-700 bg-teal-50 hover:bg-teal-100 dark:text-teal-300 dark:bg-teal-950/60 rounded-xl transition-all border border-teal-200 dark:border-teal-800/50">
-          <i data-lucide="folder-plus" class="w-4 h-4"></i>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="folder-plus" aria-hidden="true" class="lucide lucide-folder-plus w-4 h-4"><path d="M12 10v6"></path><path d="M9 13h6"></path><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"></path></svg>
           <span>＋ เพิ่มแฟ้มสะสมงานใหม่</span>
         </button>
         <button onclick="openCategoryModal()" class="flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold text-sky-700 bg-sky-50 hover:bg-sky-100 dark:text-sky-300 dark:bg-sky-950/60 rounded-xl transition-all border border-sky-200 dark:border-sky-800/50">
-          <i data-lucide="tag" class="w-4 h-4"></i>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="tag" aria-hidden="true" class="lucide lucide-tag w-4 h-4"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"></path><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"></circle></svg>
           <span>＋ จัดการหมวดหมู่ย่อย</span>
         </button>
         <button onclick="openCardModal()" class="flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold text-indigo-700 bg-indigo-50 hover:bg-indigo-100 dark:text-indigo-300 dark:bg-indigo-950/60 rounded-xl transition-all border border-indigo-200 dark:border-indigo-800/50">
-          <i data-lucide="plus-circle" class="w-4 h-4"></i>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="plus-circle" aria-hidden="true" class="lucide lucide-plus-circle w-4 h-4"><circle cx="12" cy="12" r="10"></circle><path d="M8 12h8"></path><path d="M12 8v8"></path></svg>
           <span>＋ สร้างการ์ดโปรเจกต์ใหม่</span>
         </button>
       </div>
@@ -202,24 +201,19 @@
         <!-- Search Input with Keyboard Shortcut hint -->
         <div class="relative flex-1 max-w-xl">
           <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
-            <i data-lucide="search" class="w-5 h-5"></i>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="search" aria-hidden="true" class="lucide lucide-search w-5 h-5"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg>
           </div>
-          <input 
-            type="text" 
-            id="searchInput" 
-            placeholder="ค้นหาโปรเจกต์ (เช่น วัคซีน, HOSxP, Guideline, คำนวณ)..." 
-            class="block w-full pl-11 pr-20 py-3.5 bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-750 rounded-2xl focus:ring-2 focus:ring-emerald-500 focus:border-transparent focus:outline-none text-slate-900 dark:text-white placeholder-slate-400 text-sm transition-all shadow-inner"
-          />
+          <input type="text" id="searchInput" placeholder="ค้นหาโปรเจกต์ (เช่น วัคซีน, HOSxP, Guideline, คำนวณ)..." class="block w-full pl-11 pr-20 py-3.5 bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-750 rounded-2xl focus:ring-2 focus:ring-emerald-500 focus:border-transparent focus:outline-none text-slate-900 dark:text-white placeholder-slate-400 text-sm transition-all shadow-inner">
           <div class="absolute inset-y-0 right-0 pr-3 flex items-center gap-1.5">
             <kbd class="hidden sm:inline-flex items-center px-2 py-0.5 text-[10px] font-mono font-semibold text-slate-400 bg-slate-200/60 dark:bg-slate-800 border border-slate-300/60 dark:border-slate-700 rounded-md">Ctrl K</kbd>
             <button id="clearSearchBtn" class="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hidden p-1">
-              <i data-lucide="x" class="w-4 h-4"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" aria-hidden="true" class="lucide lucide-x w-4 h-4"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
             </button>
           </div>
         </div>
 
         <div class="flex items-center gap-2.5 text-xs text-slate-500 dark:text-slate-400 bg-slate-50/80 dark:bg-slate-900/80 px-4 py-3 rounded-2xl border border-slate-200/60 dark:border-slate-800">
-          <i data-lucide="sparkles" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="sparkles" aria-hidden="true" class="lucide lucide-sparkles w-4 h-4 text-emerald-500 shrink-0"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path><path d="M20 2v4"></path><path d="M22 4h-4"></path><circle cx="4" cy="20" r="2"></circle></svg>
           <span>คลิกหมวดหมู่เพื่อกรอง หรือพิมพ์คำค้นเพื่อสืบค้นระบบงานทันที</span>
         </div>
       </div>
@@ -238,7 +232,7 @@
     <!-- EMPTY STATE VIEW -->
     <div id="emptyState" class="hidden flex-col items-center justify-center py-20 px-4 bg-white/80 dark:bg-slate-850/80 backdrop-blur-md rounded-3xl border border-slate-200/80 dark:border-slate-800 text-center shadow-sm">
       <div class="w-16 h-16 bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500 rounded-2xl flex items-center justify-center mb-4 shadow-inner">
-        <i data-lucide="folder-search" class="w-8 h-8"></i>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="folder-search" aria-hidden="true" class="lucide lucide-folder-search w-8 h-8"><path d="M10.7 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v4.1"></path><path d="m21 21-1.9-1.9"></path><circle cx="17" cy="17" r="3"></circle></svg>
       </div>
       <h3 class="text-lg font-bold text-slate-900 dark:text-white">ไม่พบระบบงานหรือโปรเจกต์ที่ตรงกับเงื่อนไข</h3>
       <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1.5 max-w-sm leading-relaxed">
@@ -252,8 +246,8 @@
   </div>
 
   <!-- FLOATING SCROLL TO TOP BUTTON -->
-  <button id="scrollToTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="fixed bottom-6 right-6 z-40 p-3 bg-white/90 dark:bg-slate-800/90 text-slate-700 dark:text-slate-200 border border-slate-200/80 dark:border-slate-700 rounded-2xl shadow-lg backdrop-blur-md opacity-0 translate-y-4 pointer-events-none transition-all duration-300 hover:bg-emerald-500 hover:text-white dark:hover:bg-emerald-500 dark:hover:text-white hover:scale-105" title="กลับสู่ด้านบน">
-    <i data-lucide="arrow-up" class="w-5 h-5"></i>
+  <button id="scrollToTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="fixed bottom-6 right-6 z-40 p-3 bg-white/90 dark:bg-slate-800/90 text-slate-700 dark:text-slate-200 border border-slate-200/80 dark:border-slate-700 rounded-2xl shadow-lg backdrop-blur-md transition-all duration-300 hover:bg-emerald-500 hover:text-white dark:hover:bg-emerald-500 dark:hover:text-white hover:scale-105 opacity-0 translate-y-4 pointer-events-none" title="กลับสู่ด้านบน">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up" aria-hidden="true" class="lucide lucide-arrow-up w-5 h-5"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg>
   </button>
 
   <!-- GLOBAL DIALOG MODAL (For Folder, Category, Card creations/edits) -->
@@ -265,7 +259,7 @@
           <span>ปรับแต่งบอร์ด</span>
         </h3>
         <button onclick="closeModal()" class="p-1.5 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 rounded-lg hover:bg-slate-200/60 dark:hover:bg-slate-800 transition-colors">
-          <i data-lucide="x" class="w-5 h-5"></i>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" aria-hidden="true" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
         </button>
       </div>
       <!-- Modal Body (Scrollable) -->
@@ -287,7 +281,7 @@
   <!-- TOAST NOTIFICATION -->
   <div id="toast" class="fixed bottom-6 left-6 z-50 bg-slate-900/95 dark:bg-slate-800/95 text-white border border-slate-800 dark:border-slate-700 px-4 py-3 rounded-2xl shadow-2xl backdrop-blur-md flex items-center gap-2.5 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
     <div class="p-1 bg-emerald-500/20 text-emerald-400 rounded-lg">
-      <i data-lucide="check-circle" class="w-4 h-4"></i>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check-circle" aria-hidden="true" class="lucide lucide-check-circle w-4 h-4"><path d="M21.801 10A10 10 0 1 1 17 3.335"></path><path d="m9 11 3 3L22 4"></path></svg>
     </div>
     <span id="toastMsg" class="text-xs sm:text-sm font-medium">บันทึกเรียบร้อย!</span>
   </div>
@@ -297,295 +291,299 @@
   // DEFAULT CONFIG & DATA STRUCTURE
   // -----------------------------------------------------------------
   const defaultFolders = [
-    {
-      "id": "folderPharmacy",
-      "name": "🏥 แฟ้มระบบงานเภสัชกรรม & คลินิก",
-      "desc": "ระบบสืบค้นข้อมูลยา, เครื่องคำนวณสูตรยาทางคลินิก, และระบบงานคลังเภสัชกรรม"
-    },
-    {
-      "id": "folderOthers",
-      "name": "📁 แฟ้มเครื่องมืออื่นๆ & งานสร้างสรรค์",
-      "desc": "ระบบบันทึกธุรกรรมการเงิน, งานวิเคราะห์ข้อมูลรูปภาพ และระบบจัดการ Prompt"
-    }
-  ];
+  {
+    "id": "folderPharmacy",
+    "name": "🏥 แฟ้มระบบงานเภสัชกรรม & คลินิก",
+    "desc": "ระบบสืบค้นข้อมูลยา, เครื่องคำนวณสูตรยาทางคลินิก, และระบบงานคลังเภสัชกรรม"
+  },
+  {
+    "id": "folderOthers",
+    "name": "📁 แฟ้มเครื่องมืออื่นๆ & งานสร้างสรรค์",
+    "desc": "ระบบบันทึกธุรกรรมการเงิน, งานวิเคราะห์ข้อมูลรูปภาพ และระบบจัดการ Prompt"
+  }
+];
 
   const defaultCategories = [
-    {
-      "id": "clinical",
-      "name": "🏥 งานคลินิก & ยา",
-      "color": "sky"
-    },
-    {
-      "id": "calculator",
-      "name": "🧮 เครื่องคำนวณ",
-      "color": "yellow"
-    },
-    {
-      "id": "management",
-      "name": "📦 คลัง & จัดการระบบ",
-      "color": "teal"
-    },
-    {
-      "id": "vaccine",
-      "name": "💉 ระบบจัดการวัคซีน",
-      "color": "purple"
-    },
-    {
-      "id": "creative",
-      "name": "🎨 สร้างสรรค์ & อื่นๆ",
-      "color": "pink"
-    }
-  ];
+  {
+    "id": "clinical",
+    "name": "🏥 งานคลินิก & ยา",
+    "color": "sky"
+  },
+  {
+    "id": "calculator",
+    "name": "🧮 เครื่องคำนวณ",
+    "color": "yellow"
+  },
+  {
+    "id": "management",
+    "name": "📦 คลัง & จัดการระบบ",
+    "color": "teal"
+  },
+  {
+    "id": "vaccine",
+    "name": "💉 ระบบจัดการวัคซีน",
+    "color": "purple"
+  },
+  {
+    "id": "creative",
+    "name": "🎨 สร้างสรรค์ & อื่นๆ",
+    "color": "pink"
+  }
+];
 
   const defaultCards = [
-    {
-      "id": "clinical-guideline-browser",
-      "folderId": "folderPharmacy",
-      "categoryId": "clinical",
-      "emoji": "📚",
-      "title": "Clinical Guideline",
-      "subtitle": "Treatment Guidelines",
-      "desc": "แหล่งรวม GUIDELINE ในการรักษาและแนวทางการปฏิบัติทางคลินิกที่สำคัญเพื่อใช้ประกอบการตัดสินใจ",
-      "links": [
-        {
-          "text": "บัญชียาหลักแห่งชาติ",
-          "url": "https://rxtoolsthailand.com/tools/nlem-browser"
-        },
-        {
-          "text": "เปิด Guideline Browser",
-          "url": "https://rxtoolsthailand.com/tools/clinical-guideline-browser"
-        },
-        {
-          "text": "เปิด Guideline CPG",
-          "url": "https://cpg.dms.go.th/"
-        }
-      ]
-    },
-    {
-      "id": "drug-timeline",
-      "folderId": "folderPharmacy",
-      "categoryId": "clinical",
-      "emoji": "📅",
-      "title": "Drug Timeline Tool",
-      "subtitle": "ADR Analyzer",
-      "desc": "เครื่องมือสร้างไทม์ไลน์ประวัติการใช้ยา เพื่อวิเคราะห์ความสัมพันธ์ของช่วงเวลาที่ได้รับยากับอาการข้างเคียง (ADR)",
-      "links": [
-        {
-          "text": "เปิด Drug Timeline Tool",
-          "url": "https://anupong0620.github.io/Drug-Timeline-Management-Tool/"
-        }
-      ]
-    },
-    {
-      "id": "drug-allergy-backup",
-      "folderId": "folderPharmacy",
-      "categoryId": "clinical",
-      "emoji": "🧬",
-      "title": "Drug Allergy (Backup)",
-      "subtitle": "Offline Database",
-      "desc": "ระบบตรวจสอบประวัติการแพ้ยาสำรอง ทำงานแบบออฟไลน์เพื่อความต่อเนื่องในการรักษาพยาบาลยามระบบขัดข้อง",
-      "links": [
-        {
-          "text": "เปิด Drug Allergy Backup",
-          "url": "https://anupong0620.github.io/drug-allergy-backup/"
-        }
-      ]
-    },
-    {
-      "id": "warfarin",
-      "folderId": "folderPharmacy",
-      "categoryId": "clinical",
-      "emoji": "🩸",
-      "title": "Warfarin Tool Suite",
-      "subtitle": "Anticoagulant Care",
-      "desc": "ชุดโปรแกรมบันทึกข้อมูลผู้ป่วยและการตรวจสอบความซ้ำซ้อนของการประเมินยา Warfarin",
-      "links": [
-        {
-          "text": "Warfarin Registry Network",
-          "url": "http://thaiacc.org/warfarin/#/"
-        },
-        {
-          "text": "Easy Warfarin Dose Adjuster<br>(For IPD)",
-          "url": "https://anupong0620.github.io/Easy-Warfarin-Dose-Adjuster/"
-        }
-      ]
-    },
-    {
-      "id": "Smart Drug Reuse",
-      "folderId": "folderPharmacy",
-      "categoryId": "management",
-      "emoji": "♻️",
-      "title": "Smart Drug Reuse",
-      "subtitle": "AppSheet System",
-      "desc": "ระบบเทคโนโลยีสารสนเทศช่วยบริหารและติดตามการนำยานอกคืนมาหมุนเวียนใช้ใหม่ (Drug Reuse) อย่างปลอดภัย",
-      "links": [
-        {
-          "text": "เปิด Smart Drug Reuse",
-          "url": "https://script.google.com/macros/s/AKfycbw3TGX5tgGPErJh2SiY638J7CdK8lioQxO6O0GrS-c0CHsFpSjkmDyL1vucXMzpL71c/exec"
-        }
-      ]
-    },
-    {
-      "id": "drug-calculator",
-      "folderId": "folderPharmacy",
-      "categoryId": "calculator",
-      "emoji": "🧮",
-      "title": "คำนวณทางเภสัช",
-      "subtitle": "Tablet to Syrup Convertor",
-      "desc": "เครื่องมือคํานวณสัดส่วนขนาดยาสูตรเม็ดปรับเข้าสู่ขนาดยาน้ำสําหรับผู้ป่วยเด็กได้อย่างแม่นยำ",
-      "links": [
-        {
-          "text": "เปิด เม็ด ---> น้ำ",
-          "url": "https://anupong0620.github.io/Drug-Calc-Pro-1.2/"
-        }
-      ]
-    },
-    {
-      "id": "kiddose-safe",
-      "folderId": "folderPharmacy",
-      "categoryId": "calculator",
-      "emoji": "📊",
-      "title": "คำนวณทาง by เภสัชอื่นๆ",
-      "subtitle": "External Pharmacy Tools",
-      "desc": "ระบบเว็บแอปพลิเคชันคํานวณและให้คําแนะนําปรับขนาดของยาระดับสูงเชิงคลินิก",
-      "links": [
-        {
-          "text": "Clinical Dose Calc by ภก.ณัฐพล เอี่ยมสากล",
-          "url": "https://clinicaldosecalculator1-2-12d373.gitlab.io/?fbclid=IwZnRzaARxNw1leHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEeYygrd-w-8E-jopxcq9dgFbUKLVBqzdynAbDQt8MND2XErRVLbrcnY7JWP30_aem_oDrLiKimcsegB39CUEIOYg"
-        },
-        {
-          "text": "Drugcheck · เพื่อนเภ",
-          "url": "https://drugcheck.doctorsplanner.com/"
-        }
-      ]
-    },
-    {
-      "id": "ctk-vaccine-manager",
-      "folderId": "folderPharmacy",
-      "categoryId": "vaccine",
-      "emoji": "💉",
-      "title": "CTK Vaccine Manager",
-      "subtitle": "ระบบจัดการวัคซีนและเวชภัณฑ์ รพ.ชาติตระการ",
-      "desc": "ระบบบริหารจัดการคลังวัคซีน โรงพยาบาลชาติตระการและเครือข่าย รพ.สต. ตรวจสอบสต็อก ตัดเบิก บันทึกรับ-จ่าย และรายงานความครอบคลุม",
-      "links": [
-        {
-          "text": "เปิดใช้งาน CTK Vaccine Manager",
-          "url": "https://script.google.com/macros/s/AKfycbxL-VrUK4_kHRUZR2ZFzcRE4dMz0hZK8tgBWGgF4X8dIdNpxGXtRWXkaPHlifTbS7R4/exec"
-        }
-      ]
-    },
-    {
-      "id": "drug-box-check",
-      "folderId": "folderPharmacy",
-      "categoryId": "management",
-      "emoji": "📦",
-      "title": "Drug Box Check",
-      "subtitle": "Emergency Box Monitor",
-      "desc": "โปรแกรมตรวจสอบกล่องยาฉุกเฉินประจำวอร์ด ตรวจสอบความถูกต้องและวันหมดอายุอย่างต่อเนื่อง",
-      "links": [
-         {
-          "text": "เปิด Drug Box Check V.3",
-          "url": "https://script.google.com/macros/s/AKfycbytPyh5Lsmbka2jyRoRe-qT2DoZRr_oeEDZQnwt51eYFbLQLihN95pUrN9Re_OMIBlZgA/exec"
-        }, 
-        {
-          "text": "เปิด Drug Box Check V.2",
-          "url": "https://anupong0620.github.io/EMER-BOX-2-test/"
-        }
-      ]
-    },
-    {
-      "id": "price-check",
-      "folderId": "folderPharmacy",
-      "categoryId": "management",
-      "emoji": "💰",
-      "title": "ราคาขายยา รพ.รัฐ",
-      "subtitle": "State Hospital Pricing",
-      "desc": "เครื่องมือสืบค้นและเทียบข้อมูลราคาขายยาในกลุ่มโรงพยาบาลรัฐบาล เพื่อความเหมาะสมด้านจัดจัดเตรียมงบประมาณ",
-      "links": [
-        {
-          "text": "ตรวจสอบราคาขายยา",
-          "url": "https://anupong0620.github.io/Price-Check/"
-        }
-      ]
-    },
-    {
-      "id": "pharmacist-pro-adr",
-      "folderId": "folderPharmacy",
-      "categoryId": "clinical",
-      "emoji": "💊",
-      "title": "ข้อมูลอ้างอิงยา",
-      "subtitle": "Clinical Reference Databases",
-      "desc": "ทางเข้าสืบค้นฐานข้อมูลความรู้ยาและแนวทางการรักษาระดับมาตรฐานสากลที่จำเป็นเชิงคลินิก",
-      "links": [
-        {
-          "text": "MERCK Manuals",
-          "url": "https://www.merckmanuals.com/professional"
-        },
-        {
-          "text": "MEDSCAPE Portal",
-          "url": "https://www.medscape.com/?_gl=1*1e6qt4u*_gcl_au*NDgzODA1NTc2LjE3ODAwNTQ4NTY."
-        },
-        {
-          "text": "MIMs",
-          "url": "https://www.mims.com/thailand"
-        },
-        {
-          "text": "drug identification",
-          "url": "https://app.drugbase-th.workers.dev/drug"
-        }
-      ]
-    },
-    {
-      "id": "forexflow",
-      "folderId": "folderOthers",
-      "categoryId": "creative",
-      "emoji": "📈",
-      "title": "ForexFlow",
-      "subtitle": "Trade Analytics Tool",
-      "desc": "ระบบบันทึกสถิติการเทรดคำนวณสัดส่วนกำไร-ขาดทุน และวิเคราะห์ Performance รายเดือนอย่างละเอียด",
-      "links": [
-        {
-          "text": "เปิด ForexFlow",
-          "url": "https://aistudio.google.com/apps/fac04af7-ea1d-4a8c-981a-cfd588411c71?showPreview=true&showAssistant=true"
-        }
-      ]
-    },
-    {
-      "id": "canva-metadata-gen",
-      "folderId": "folderOthers",
-      "categoryId": "creative",
-      "emoji": "🎨",
-      "title": "Canva Metadata Gen",
-      "subtitle": "AI Image Metadata Assistant",
-      "desc": "ระบบปัญญาประดิษฐ์ (AI) ช่วยคิดวิเคราะห์และสร้างหัวข้อ (Title) และแท็กหลัก (Keyword) สำหรับงานกราฟิก",
-      "links": [
-        {
-          "text": "เปิด Canva Metadata Gen",
-          "url": "https://ai.studio/apps/drive/1SeJSsq40PmkL4YMer5rOtQIg3UonJ6qp"
-        }
-      ]
-    },
-    {
-      "id": "prompt-studio-pro",
-      "folderId": "folderOthers",
-      "categoryId": "creative",
-      "emoji": "🧠",
-      "title": "Prompt Studio Pro",
-      "subtitle": "Workspace Generator",
-      "desc": "พื้นที่ทำงานบริหารจัดการชุดคำสั่ง (Prompt Workspace) สำหรับการเขียนเนื้อหาเชิงลึกและจัดระเบียบบริบทงานเขียน",
-      "links": [
-        {
-          "text": "เปิด Prompt Studio Pro",
-          "url": "https://anupong0620.github.io/Prompt-Studio-Pro/"
-        }
-      ]
-    }
-  ];
+  {
+    "id": "clinical-guideline-browser",
+    "folderId": "folderPharmacy",
+    "categoryId": "clinical",
+    "emoji": "📚",
+    "title": "Clinical Guideline",
+    "subtitle": "Treatment Guidelines",
+    "desc": "แหล่งรวม GUIDELINE ในการรักษาและแนวทางการปฏิบัติทางคลินิกที่สำคัญเพื่อใช้ประกอบการตัดสินใจ",
+    "links": [
+      {
+        "text": "บัญชียาหลักแห่งชาติ",
+        "url": "https://rxtoolsthailand.com/tools/nlem-browser"
+      },
+      {
+        "text": "เปิด Guideline Browser",
+        "url": "https://rxtoolsthailand.com/tools/clinical-guideline-browser"
+      },
+      {
+        "text": "เปิด Guideline CPG",
+        "url": "https://cpg.dms.go.th/"
+      }
+    ]
+  },
+  {
+    "id": "drug-timeline",
+    "folderId": "folderPharmacy",
+    "categoryId": "clinical",
+    "emoji": "📅",
+    "title": "Drug Timeline Tool",
+    "subtitle": "ADR Analyzer",
+    "desc": "เครื่องมือสร้างไทม์ไลน์ประวัติการใช้ยา เพื่อวิเคราะห์ความสัมพันธ์ของช่วงเวลาที่ได้รับยากับอาการข้างเคียง (ADR)",
+    "links": [
+      {
+        "text": "เปิด Drug Timeline Tool",
+        "url": "https://anupong0620.github.io/Drug-Timeline-Management-Tool/"
+      }
+    ]
+  },
+  {
+    "id": "drug-allergy-backup",
+    "folderId": "folderPharmacy",
+    "categoryId": "clinical",
+    "emoji": "🧬",
+    "title": "Drug Allergy (Backup)",
+    "subtitle": "Offline Database",
+    "desc": "ระบบตรวจสอบประวัติการแพ้ยาสำรอง ทำงานแบบออฟไลน์เพื่อความต่อเนื่องในการรักษาพยาบาลยามระบบขัดข้อง",
+    "links": [
+      {
+        "text": "เปิด Drug Allergy Backup",
+        "url": "https://anupong0620.github.io/drug-allergy-backup/"
+      }
+    ]
+  },
+  {
+    "id": "warfarin",
+    "folderId": "folderPharmacy",
+    "categoryId": "clinical",
+    "emoji": "🩸",
+    "title": "Warfarin Tool Suite",
+    "subtitle": "Anticoagulant Care",
+    "desc": "ชุดโปรแกรมบันทึกข้อมูลผู้ป่วยและการตรวจสอบความซ้ำซ้อนของการประเมินยา Warfarin",
+    "links": [
+      {
+        "text": "Warfarin Registry Network",
+        "url": "http://thaiacc.org/warfarin/#/"
+      },
+      {
+        "text": "Easy Warfarin Dose Adjuster<br>(For IPD)",
+        "url": "https://anupong0620.github.io/Easy-Warfarin-Dose-Adjuster/"
+      }
+    ]
+  },
+  {
+    "id": "Smart Drug Reuse",
+    "folderId": "folderPharmacy",
+    "categoryId": "management",
+    "emoji": "♻️",
+    "title": "Smart Drug Reuse",
+    "subtitle": "AppSheet System",
+    "desc": "ระบบเทคโนโลยีสารสนเทศช่วยบริหารและติดตามการนำยานอกคืนมาหมุนเวียนใช้ใหม่ (Drug Reuse) อย่างปลอดภัย",
+    "links": [
+      {
+        "text": "เปิด Smart Drug Reuse",
+        "url": "https://script.google.com/macros/s/AKfycbw3TGX5tgGPErJh2SiY638J7CdK8lioQxO6O0GrS-c0CHsFpSjkmDyL1vucXMzpL71c/exec"
+      }
+    ]
+  },
+  {
+    "id": "drug-calculator",
+    "folderId": "folderPharmacy",
+    "categoryId": "calculator",
+    "emoji": "🧮",
+    "title": "คำนวณทางเภสัช",
+    "subtitle": "Pharmacy Calculators",
+    "desc": "เครื่องมือคำนวณทางเภสัชกรรม: แปลงขนาดยาเม็ดเป็นยาน้ำสำหรับเด็ก และคำนวณผสมน้ำเกลือปรับความเข้มข้น (50% Glucose 50 mL)",
+    "links": [
+      {
+        "text": "เปิด เม็ด ---> น้ำ",
+        "url": "https://anupong0620.github.io/Drug-Calc-Pro-1.2/"
+      },
+      {
+        "text": "คำนวณผสมน้ำเกลือ รพ. (50% Glucose 50 mL)",
+        "url": "https://anupong0620.github.io/IV-fluid-calculator/"
+      }
+    ]
+  },
+  {
+    "id": "kiddose-safe",
+    "folderId": "folderPharmacy",
+    "categoryId": "calculator",
+    "emoji": "📊",
+    "title": "คำนวณทาง by เภสัชอื่นๆ",
+    "subtitle": "External Pharmacy Tools",
+    "desc": "ระบบเว็บแอปพลิเคชันคํานวณและให้คําแนะนําปรับขนาดของยาระดับสูงเชิงคลินิก",
+    "links": [
+      {
+        "text": "Clinical Dose Calc by ภก.ณัฐพล เอี่ยมสากล",
+        "url": "https://clinicaldosecalculator1-2-12d373.gitlab.io/?fbclid=IwZnRzaARxNw1leHRuA2FlbQIxMQBzcnRjBmFwcF9pZAo2NjI4NTY4Mzc5AAEeYygrd-w-8E-jopxcq9dgFbUKLVBqzdynAbDQt8MND2XErRVLbrcnY7JWP30_aem_oDrLiKimcsegB39CUEIOYg"
+      },
+      {
+        "text": "Drugcheck · เพื่อนเภ",
+        "url": "https://drugcheck.doctorsplanner.com/"
+      }
+    ]
+  },
+  {
+    "id": "ctk-vaccine-manager",
+    "folderId": "folderPharmacy",
+    "categoryId": "vaccine",
+    "emoji": "💉",
+    "title": "CTK Vaccine Manager",
+    "subtitle": "ระบบจัดการวัคซีนและเวชภัณฑ์ รพ.ชาติตระการ",
+    "desc": "ระบบบริหารจัดการคลังวัคซีน โรงพยาบาลชาติตระการและเครือข่าย รพ.สต. ตรวจสอบสต็อก ตัดเบิก บันทึกรับ-จ่าย และรายงานความครอบคลุม",
+    "links": [
+      {
+        "text": "เปิดใช้งาน CTK Vaccine Manager",
+        "url": "https://script.google.com/macros/s/AKfycbxL-VrUK4_kHRUZR2ZFzcRE4dMz0hZK8tgBWGgF4X8dIdNpxGXtRWXkaPHlifTbS7R4/exec"
+      }
+    ]
+  },
+  {
+    "id": "drug-box-check",
+    "folderId": "folderPharmacy",
+    "categoryId": "management",
+    "emoji": "📦",
+    "title": "Drug Box Check",
+    "subtitle": "Emergency Box Monitor",
+    "desc": "โปรแกรมตรวจสอบกล่องยาฉุกเฉินประจำวอร์ด ตรวจสอบความถูกต้องและวันหมดอายุอย่างต่อเนื่อง",
+    "links": [
+      {
+        "text": "เปิด Drug Box Check V.3",
+        "url": "https://script.google.com/macros/s/AKfycbytPyh5Lsmbka2jyRoRe-qT2DoZRr_oeEDZQnwt51eYFbLQLihN95pUrN9Re_OMIBlZgA/exec"
+      },
+      {
+        "text": "เปิด Drug Box Check V.2",
+        "url": "https://anupong0620.github.io/EMER-BOX-2-test/"
+      }
+    ]
+  },
+  {
+    "id": "price-check",
+    "folderId": "folderPharmacy",
+    "categoryId": "management",
+    "emoji": "💰",
+    "title": "ราคาขายยา รพ.รัฐ",
+    "subtitle": "State Hospital Pricing",
+    "desc": "เครื่องมือสืบค้นและเทียบข้อมูลราคาขายยาในกลุ่มโรงพยาบาลรัฐบาล เพื่อความเหมาะสมด้านจัดจัดเตรียมงบประมาณ",
+    "links": [
+      {
+        "text": "ตรวจสอบราคาขายยา",
+        "url": "https://anupong0620.github.io/Price-Check/"
+      }
+    ]
+  },
+  {
+    "id": "pharmacist-pro-adr",
+    "folderId": "folderPharmacy",
+    "categoryId": "clinical",
+    "emoji": "💊",
+    "title": "ข้อมูลอ้างอิงยา",
+    "subtitle": "Clinical Reference Databases",
+    "desc": "ทางเข้าสืบค้นฐานข้อมูลความรู้ยาและแนวทางการรักษาระดับมาตรฐานสากลที่จำเป็นเชิงคลินิก",
+    "links": [
+      {
+        "text": "MERCK Manuals",
+        "url": "https://www.merckmanuals.com/professional"
+      },
+      {
+        "text": "MEDSCAPE Portal",
+        "url": "https://www.medscape.com/?_gl=1*1e6qt4u*_gcl_au*NDgzODA1NTc2LjE3ODAwNTQ4NTY."
+      },
+      {
+        "text": "MIMs",
+        "url": "https://www.mims.com/thailand"
+      },
+      {
+        "text": "drug identification",
+        "url": "https://app.drugbase-th.workers.dev/drug"
+      }
+    ]
+  },
+  {
+    "id": "forexflow",
+    "folderId": "folderOthers",
+    "categoryId": "creative",
+    "emoji": "📈",
+    "title": "ForexFlow",
+    "subtitle": "Trade Analytics Tool",
+    "desc": "ระบบบันทึกสถิติการเทรดคำนวณสัดส่วนกำไร-ขาดทุน และวิเคราะห์ Performance รายเดือนอย่างละเอียด",
+    "links": [
+      {
+        "text": "เปิด ForexFlow",
+        "url": "https://aistudio.google.com/apps/fac04af7-ea1d-4a8c-981a-cfd588411c71?showPreview=true&showAssistant=true"
+      }
+    ]
+  },
+  {
+    "id": "canva-metadata-gen",
+    "folderId": "folderOthers",
+    "categoryId": "creative",
+    "emoji": "🎨",
+    "title": "Canva Metadata Gen",
+    "subtitle": "AI Image Metadata Assistant",
+    "desc": "ระบบปัญญาประดิษฐ์ (AI) ช่วยคิดวิเคราะห์และสร้างหัวข้อ (Title) และแท็กหลัก (Keyword) สำหรับงานกราฟิก",
+    "links": [
+      {
+        "text": "เปิด Canva Metadata Gen",
+        "url": "https://ai.studio/apps/drive/1SeJSsq40PmkL4YMer5rOtQIg3UonJ6qp"
+      }
+    ]
+  },
+  {
+    "id": "prompt-studio-pro",
+    "folderId": "folderOthers",
+    "categoryId": "creative",
+    "emoji": "🧠",
+    "title": "Prompt Studio Pro",
+    "subtitle": "Workspace Generator",
+    "desc": "พื้นที่ทำงานบริหารจัดการชุดคำสั่ง (Prompt Workspace) สำหรับการเขียนเนื้อหาเชิงลึกและจัดระเบียบบริบทงานเขียน",
+    "links": [
+      {
+        "text": "เปิด Prompt Studio Pro",
+        "url": "https://anupong0620.github.io/Prompt-Studio-Pro/"
+      }
+    ]
+  }
+];
 
-    // Storage Keys (Bumped to v7 for clean sync and upgrade)
+    // Storage Keys (Bumped to v8 for clean sync and upgrade)
     const STORE_FOLDERS = 'custom:folders:v7';
     const STORE_CATEGORIES = 'custom:categories:v7';
-    const STORE_CARDS = 'custom:cards:v7';
+    const STORE_CARDS = 'custom:cards:v8';
     const STORE_THEME = 'projectGridTheme';
 
     // Explicit DOM Element References
@@ -614,7 +612,10 @@
     function loadState() {
       folders = JSON.parse(localStorage.getItem(STORE_FOLDERS)) || JSON.parse(localStorage.getItem('custom:folders:v6')) || JSON.parse(localStorage.getItem('custom:folders:v5')) || defaultFolders;
       categories = JSON.parse(localStorage.getItem(STORE_CATEGORIES)) || JSON.parse(localStorage.getItem('custom:categories:v6')) || JSON.parse(localStorage.getItem('custom:categories:v5')) || defaultCategories;
-      cards = JSON.parse(localStorage.getItem(STORE_CARDS)) || defaultCards;
+
+      const savedV8 = localStorage.getItem(STORE_CARDS);
+      const savedV7 = localStorage.getItem('custom:cards:v7');
+      cards = JSON.parse(savedV8 || savedV7 || 'null') || defaultCards;
 
       // ลบการ์ด vaccine-manager เก่าออก เพื่อให้แสดงเฉพาะ CTK Vaccine Manager ตามที่ต้องการ
       cards = cards.filter(c => c.id !== 'vaccine-manager');
@@ -625,6 +626,24 @@
           cards.push(dc);
         }
       });
+
+      // อัปเดตลิงก์ใหม่เข้าการ์ด "คำนวณทางเภสัช" เมื่อผู้ใช้อัปเกรดจาก v7 เป็น v8 ครั้งแรก
+      if (!savedV8) {
+        const defaultCalcCard = defaultCards.find(c => c.id === 'drug-calculator');
+        const userCalcCard = cards.find(c => c.id === 'drug-calculator');
+        if (defaultCalcCard && userCalcCard) {
+          userCalcCard.links = userCalcCard.links || [];
+          defaultCalcCard.links.forEach(dl => {
+            if (!userCalcCard.links.some(ul => ul.url === dl.url)) {
+              userCalcCard.links.push(dl);
+            }
+          });
+          if (userCalcCard.subtitle === 'Tablet to Syrup Convertor') {
+            userCalcCard.subtitle = defaultCalcCard.subtitle;
+            userCalcCard.desc = defaultCalcCard.desc;
+          }
+        }
+      }
     }
 
     function saveState() {
@@ -1590,6 +1609,7 @@
         localStorage.removeItem(STORE_FOLDERS);
         localStorage.removeItem(STORE_CATEGORIES);
         localStorage.removeItem(STORE_CARDS);
+        localStorage.removeItem('custom:cards:v7');
         localStorage.removeItem('custom:cards:v6');
         localStorage.removeItem('custom:cards:v5');
         
@@ -1625,5 +1645,6 @@
       renderDashboard();
     };
   </script>
-</body>
-</html>
+
+
+</body></html>
